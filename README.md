@@ -22,18 +22,15 @@
 В каталоге WordPress был открыт путь:
 
 ```
-
 wp-content/plugins
-
 ```
 
 Внутри него была создана папка плагина:
 
 ```
-
 usm-notes
-
 ````
+<img width="646" height="394" alt="Image" src="https://github.com/user-attachments/assets/d8969668-47bd-4b71-8306-09789d05bc17" />
 
 Также был включён режим отладки в файле `wp-config.php`:
 
@@ -58,6 +55,8 @@ usm-notes.php
 
 После этого плагин был активирован в панели WordPress через раздел **Плагины**.
 
+<img width="892" height="205" alt="Image" src="https://github.com/user-attachments/assets/b49f5f98-680d-4b37-a657-33fbaa07af85" />
+
 ### 3. Регистрация Custom Post Type
 
 Был создан пользовательский тип записей **Notițe (Notes)** с помощью функции:
@@ -75,6 +74,7 @@ register_post_type()
 * удобные labels
 
 После активации в админке появился новый раздел **Notițe**.
+<img width="415" height="128" alt="Image" src="https://github.com/user-attachments/assets/4e5b07ee-27c2-448c-abbe-007ff4f6ee87" />
 
 ### 4. Регистрация пользовательской таксономии
 
@@ -165,7 +165,8 @@ Nu există notițe cu parametrii specificați
 * текст
 * приоритет
 * дата
-
+<img width="925" height="824" alt="Image" src="https://github.com/user-attachments/assets/5765a4dd-47b9-437d-96d6-be8000671ef3" />
+<img width="933" height="791" alt="Image" src="https://github.com/user-attachments/assets/f7e7f487-cf1b-446a-b4fd-2c6f3ba7eea0" />
 Была создана страница:
 
 ```
@@ -186,7 +187,9 @@ All Notes
 ```
 
 Shortcode корректно выводит данные.
+<img width="931" height="624" alt="Image" src="https://github.com/user-attachments/assets/3b4fb839-863b-4083-9e8e-f535d0b85f3a" />
 
+<img width="927" height="904" alt="Image" src="https://github.com/user-attachments/assets/954416c3-a53e-40c7-beba-cf2a8cfe979b" />
 
 ## Результат
 
