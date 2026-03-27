@@ -45,7 +45,7 @@ define('WP_DEBUG', true);
 ```
 usm-notes.php
 ```
-
+<img width="1105" height="962" alt="Image" src="https://github.com/user-attachments/assets/6e760c9b-c24c-4acb-902d-74101ac2316b" />
 В него были добавлены метаданные:
 
 * название плагина
